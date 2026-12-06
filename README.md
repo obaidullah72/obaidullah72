@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Obaidullah+Mansoor!;" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=720&height=70&duration=3200&pause=900&lines=Hi%2C+I'm+Obaidullah+Mansoor+%F0%9F%91%8B;Frontend+%26+Full-Stack+Developer;Data+Analytics+%26+AI+Engineering" alt="Animated introduction" />
 </div>
 
 <div align="center">
@@ -10,9 +10,11 @@
 
 <div align="center">
 
-### 🚀 Python Data Scientist | AI Engineer | Django Developer | Flutter Developer
+### Frontend Developer · Full-Stack Developer · Data Analytics & AI Engineer
 
-🎓 **BS – Computer Science** | 🌐 **[zonexdev.net](https://zonexdev.net/)**
+**React · Next.js · Tailwind CSS · Python · Django · Data & AI**
+
+🎓 **BS – Computer Science** · 🌐 **[Portfolio](https://zonexdev.net/)**
 
 </div>
 
@@ -26,6 +28,10 @@
 
 <div align="center">
 
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
@@ -34,7 +40,6 @@
 [![AI](https://img.shields.io/badge/AI-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://en.wikipedia.org/wiki/Artificial_intelligence)
 [![Data Science](https://img.shields.io/badge/Data%20Science-9B59B6?style=for-the-badge&logo=pandas&logoColor=white)](https://en.wikipedia.org/wiki/Data_science)
 [![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF9800?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://en.wikipedia.org/wiki/Machine_learning)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 [![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
 [![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
@@ -64,11 +69,11 @@
 
 <div align="justify">
 
-I'm a **Python-focused Data Science & AI Engineer** with experience in building **machine learning models, AI-driven systems, and data-powered APIs**. Alongside AI, I actively work as a **Django & Django REST Framework (DRF) backend developer** and a **Flutter mobile developer**, delivering scalable and production-ready applications.
+I'm a **Frontend and Full-Stack Developer** working with **React, Next.js, and Tailwind CSS** to build responsive, accessible web experiences. I also work across backend development with **Python, Django, and Django REST Framework (DRF)**, connecting polished interfaces to reliable APIs and databases.
 
-I love turning **data into intelligence**, building **clean backend architectures**, and crafting **smooth cross-platform mobile apps**. Strong believer in **clean code, performance, and continuous learning**.
+My work also spans **data analytics and AI engineering**: exploring datasets, communicating insights through visualizations, and building machine-learning and AI-powered solutions. I enjoy taking a project from its user interface through its backend and data layer, with a focus on maintainable code, thoughtful UX, and continuous learning.
 
-When I'm not coding, you can find me playing chess, exploring new AI technologies, or contributing to open-source projects. I'm always eager to learn new technologies and collaborate on exciting projects!
+Outside of development, I enjoy playing chess, exploring new technologies, and contributing to open-source projects.
 
 </div>
 
@@ -78,12 +83,12 @@ When I'm not coding, you can find me playing chess, exploring new AI technologie
 
 <div align="center">
 
-| 🤖 **AI & ML** | 🧠 **Backend** | 📱 **Mobile** | 📊 **Data Science** |
+| 💻 **Frontend Engineering** | 🧩 **Full-Stack Development** | 📊 **Data Analytics** | 🤖 **AI Engineering** |
 |:---:|:---:|:---:|:---:|
-| Machine Learning Models | RESTful APIs | Cross-platform Apps | Data Analysis |
-| Deep Learning | Database Design | State Management | Data Visualization |
-| NLP & LLMs | Authentication | Firebase Integration | Model Optimization |
-| Computer Vision | Microservices | UI/UX Design | Statistical Analysis |
+| React, Next.js & TypeScript | Responsive apps & REST APIs | Data cleaning & exploration | Machine learning workflows |
+| Tailwind CSS & component UI | Django, DRF & integrations | Pandas, NumPy & SQL | Deep learning with PyTorch |
+| Accessibility & performance | Authentication & databases | Visualization & reporting | NLP, LLMs & applied AI |
+| Reusable, maintainable code | End-to-end feature delivery | Statistical analysis | Model evaluation |
 
 </div>
 
@@ -95,24 +100,44 @@ When I'm not coding, you can find me playing chess, exploring new AI technologie
 <tr>
 <td valign="top" width="50%">
 
-### 🤖 AI & Data Science
-- **Languages:** Python
-- **Libraries:** NumPy, Pandas, Matplotlib, Seaborn, Plotly
-- **ML/DL:** Scikit-learn, TensorFlow, PyTorch, Keras
-- **NLP:** NLTK, spaCy, Transformers
-- **Computer Vision:** OpenCV, PIL
-- **Focus:** Data Analysis, Visualization, Model Evaluation & Optimization, AI & ML API Integrations
+### 💻 Frontend Engineering
+- **Frameworks:** React, Next.js
+- **Languages:** JavaScript, TypeScript, HTML5, CSS3
+- **Styling:** Tailwind CSS, Bootstrap
+- **Focus:** Responsive interfaces, reusable components, accessibility, and performance
 
 </td>
 <td valign="top" width="50%">
 
-### 🧠 Backend Development
+### 🧩 Full-Stack & Backend Development
+- **Frontend:** React, Next.js, Tailwind CSS
 - **Framework:** Django, Django REST Framework (DRF)
-- **APIs:** REST APIs & Authentication (JWT, OAuth2)
-- **Databases:** PostgreSQL / MySQL / SQLite / MongoDB
-- **Tools:** Celery & Background Tasks, Docker (Foundational), Redis
+- **APIs:** REST APIs, JWT & OAuth2 authentication
+- **Databases:** PostgreSQL, MySQL, SQLite, MongoDB
+- **Tools:** Celery, Redis, Docker (foundational)
 - **Testing:** pytest, unittest
-- **Deployment:** AWS, Heroku, Vercel
+- **Deployment:** Vercel, AWS, Heroku
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+### 📊 Data Analytics & Data Science
+- **Languages:** Python, SQL
+- **Analysis:** Pandas, NumPy, statistics
+- **Visualization:** Matplotlib, Seaborn, Plotly
+- **Machine Learning:** Scikit-learn, model evaluation
+- **Tools:** Jupyter Notebook
+
+</td>
+<td valign="top" width="50%">
+
+### 🤖 AI & Machine Learning Engineering
+- **Frameworks:** PyTorch, TensorFlow, Keras
+- **NLP:** NLTK, spaCy, Transformers
+- **Computer Vision:** OpenCV, PIL
+- **Focus:** Deep learning, LLMs, RAG, and AI/ML integrations
 
 </td>
 </tr>
@@ -130,13 +155,11 @@ When I'm not coding, you can find me playing chess, exploring new AI technologie
 </td>
 <td valign="top" width="50%">
 
-### 🛠️ Other Skills
+### 🛠️ Developer Tools & Languages
 - **Languages:** Python, Java, C++, JavaScript, Dart
-- **Development:** Android Development, Web Development
-- **Web:** HTML5 / CSS3 / JavaScript, Bootstrap, React (Basics)
-- **Version Control:** Git & GitHub, GitLab, Bitbucket
+- **Version Control:** Git, GitHub, GitLab, Bitbucket
 - **Tools:** Postman, Jupyter Notebook, VS Code, Android Studio
-- **Design:** Figma (Basics), Adobe XD (Basics)
+- **Design:** Figma, Adobe XD
 
 </td>
 </tr>
@@ -149,6 +172,10 @@ When I'm not coding, you can find me playing chess, exploring new AI technologie
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" width="50" alt="Python" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="50" width="50" alt="Django" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" width="50" alt="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50" width="50" alt="Next.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="50" width="50" alt="Tailwind CSS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50" width="50" alt="TypeScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="50" width="50" alt="Flutter" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="50" width="50" alt="TensorFlow" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="50" width="50" alt="PyTorch" />
@@ -178,6 +205,10 @@ When I'm not coding, you can find me playing chess, exploring new AI technologie
   <img width="100%" src="https://github-contribution-stats.vercel.app/api/?username=obaidullah72" alt="Contribution Stats" />
 </div>
 
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/obaidullah72/obaidullah72/main/output/github-contribution-grid-snake.gif" alt="Animated GitHub contribution graph" />
+</div>
+
 <!-- <div align="center">
   <img width="49%" src="https://streak-stats.demolab.com/?user=obaidullah72&theme=radical&hide_border=true" alt="GitHub Streak" />
 </div> -->
@@ -193,9 +224,10 @@ When I'm not coding, you can find me playing chess, exploring new AI technologie
 
 <div align="left">
 
-- 🚀 Building **AI-powered & data-driven products**
-- 🤖 Exploring **LLMs, RAG pipelines & applied AI**
-- 📱 Shipping **real-world Flutter apps**
+- 💻 Building responsive web experiences with **React, Next.js & Tailwind CSS**
+- 🧩 Developing full-stack features and APIs with **Django & Django REST Framework**
+- 📊 Exploring **data analytics, LLMs, RAG pipelines & applied AI**
+- 📱 Continuing to build cross-platform apps with **Flutter**
 - 🔒 Learning **Cybersecurity & Ethical Hacking**
 - ♟️ Chess enthusiast
 - 📚 Contributing to **open-source projects**
@@ -203,7 +235,7 @@ When I'm not coding, you can find me playing chess, exploring new AI technologie
 ### 🥅 2026 Goals
 - ✅ Contribute to **open-source AI & backend projects**
 - ✅ Build impactful **AI + data platforms**
-- ✅ Grow into a **full-stack AI engineer**
+- ✅ Deepen **full-stack development and applied AI** expertise
 - ✅ Master **Cloud Computing** (AWS, Azure, GCP)
 - ✅ Publish **research papers** in AI/ML domain
 - ✅ Build a **portfolio of production-ready applications**
