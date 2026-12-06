@@ -12,9 +12,9 @@
 
 <div align="center">
 
-### Frontend Developer · Full-Stack Developer · Data Analytics & AI Engineer
+### I'm <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=26&center=false&vCenter=true&width=560&height=38&duration=2400&pause=700&color=0891B2&lines=Frontend+Developer;Full-Stack+Developer;Data+Analytics+Engineer;AI+Engineer;React+%26+Next.js+Developer" alt="Animated roles" />
 
-**React · Next.js · Tailwind CSS · Python · Django · Data & AI**
+**React · Next.js · Tailwind CSS · TypeScript · Python · Django · PostgreSQL · Pandas · NumPy · PyTorch · TensorFlow · Flutter**
 
 🎓 **BS – Computer Science** · 🌐 **[Portfolio](https://zonexdev.net/)**
 
