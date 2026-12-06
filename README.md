@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Obaidullah%20Mansoor&fontSize=48&fontAlignY=38&fontColor=FFFFFF&color=0:0891B2,50:2563EB,100:7C3AED&animation=twinkling" alt="Obaidullah Mansoor animated header" />
+
   <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=720&height=70&duration=3200&pause=900&lines=Hi%2C+I'm+Obaidullah+Mansoor+%F0%9F%91%8B;Frontend+%26+Full-Stack+Developer;Data+Analytics+%26+AI+Engineering" alt="Animated introduction" />
 </div>
 
