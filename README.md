@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Obaidullah%20Mansoor&fontSize=48&fontAlignY=38&fontColor=FFFFFF&color=0:0891B2,50:2563EB,100:7C3AED&animation=twinkling" alt="Obaidullah Mansoor animated header" />
 
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=720&height=70&duration=3200&pause=900&lines=Hi%2C+I'm+Obaidullah+Mansoor+%F0%9F%91%8B;Frontend+%26+Full-Stack+Developer;Data+Analytics+%26+AI+Engineering" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=720&height=70&duration=3200&pause=900&lines=Frontend+%26+Full-Stack+Developer;Data+Analytics+%26+AI+Engineering" alt="Animated introduction" />
 </div>
 
 <div align="center">
@@ -12,23 +12,11 @@
 
 <div align="center">
 
-### I'm <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=26&center=false&vCenter=true&width=580&height=38&duration=2400&pause=700&color=0891B2&lines=Frontend+Developer;Full-Stack+Developer;Data+Analytics+Engineer;AI+Engineer" alt="Animated developer roles" />
+### Frontend Developer · Full-Stack Developer · Data Analytics & AI Engineer
 
-Building polished web experiences and practical, data-informed products — from responsive interfaces to backend APIs and AI-powered features.
+**React · Next.js · Tailwind CSS · Python · Django · Data & AI**
 
-<br />
-
-[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)](https://www.djangoproject.com/)
-[![Data & AI](https://img.shields.io/badge/Data_Analytics_&_AI-7C3AED?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
-
-🎓 **BS in Computer Science** &nbsp;·&nbsp; 🌐 **[Explore my portfolio](https://zonexdev.net/)**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidullah72/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:obaidullah3372@gmail.com)
+🎓 **BS – Computer Science** · 🌐 **[Portfolio](https://zonexdev.net/)**
 
 </div>
 
